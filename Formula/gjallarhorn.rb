@@ -14,8 +14,8 @@
 class Gjallarhorn < Formula
   desc "From-scratch Odin web framework, ORM and template engine, with a scaffolding CLI"
   homepage "https://github.com/Lvcky-gg/Gjallarhorn"
-  url "https://github.com/Lvcky-gg/Gjallarhorn/archive/refs/tags/1.0.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000" # bumped on release
+  url "https://github.com/Lvcky-gg/Gjallarhorn/archive/refs/tags/1.0.7.tar.gz"
+  sha256 "320ab02b477b904678e0e6651ece37a3db5f28aeaff1a9861695fbf9c4123f5a"# bumped on release
   license "MIT"
   head "https://github.com/Lvcky-gg/Gjallarhorn.git", branch: "main"
 
